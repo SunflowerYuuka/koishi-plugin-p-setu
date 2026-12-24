@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-p-setu",
-  "description": "p点-涩图，不会吞图的涩图插件，需要配合p-qiandao食用,更新tag可选显示",
-  "version": "1.0.5",
+  "description": "Koishi P 点图片插件：跨容器发送、反代重试与全局队列",
+  "version": "2.3.0",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
@@ -11,10 +11,10 @@
     "gfjdh <2556123498@qq.com>"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/gfjdh/koishi-plugin-p-setu",
+  "homepage": "https://github.com/SunflowerYuuka/koishi-plugin-p-setu",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gfjdh/koishi-plugin-p-setu.git"
+    "url": "git+https://github.com/SunflowerYuuka/koishi-plugin-p-setu.git"
   },
   "keywords": [
     "chatbot",
@@ -32,5 +32,15 @@
         "puppeteer"
       ]
     }
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.1",
+    "typescript": "~5.9.3",
+    "@types/node": "^22.0.0"
   }
 }
