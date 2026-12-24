@@ -12,9 +12,7 @@ export const inject = ['database', 'puppeteer'];
 export const usage = `
 - **指令：p-setu [tag...]**
 
-    别名：涩图，色图
-
-    支持多个标签，请使用空格分隔。例如：\`涩图 猫耳 女仆\`
+    支持多个标签，请使用空格分隔。例如：\`p-setu 风景 星空\`
 
     参数：
 
@@ -369,7 +367,6 @@ export async function apply(ctx, raw) {
   }
 
 ctx.command('p/p-setu [...tags]')
-  .alias('涩图', '色图', 'setu')
   .option('r18', '-r')
   .option('exai', '-e')
   .option('ai', '-a')
